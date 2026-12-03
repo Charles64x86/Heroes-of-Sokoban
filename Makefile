@@ -1,9 +1,10 @@
 CC = gcc
 CFLAGS = -lraylib -lGL -lm -lpthread -ldl -lrt -lX11 
-main: main.c
-	$(CC) main.c data/levels.c -o sokoban $(CFLAGS)
+
+sokoban: main.c
+	$(CC) &^ data/levels.c -o $@ $(CFLAGS)
 clean:
-	rm -rf sokoban
+	rm sokoban
 run:
 	$(CC) main.c data/levels.c -o sokoban $(CFLAGS)
 	./sokoban

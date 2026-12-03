@@ -564,8 +564,6 @@ int simulate(void)
                 inMenu = false;
             }
         }
-        printf("%d\n", menuSelected);
-    
     }
     if (delta.x == 0 && delta.y == 0) return 0;
     else {
